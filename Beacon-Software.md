@@ -1,3 +1,8 @@
+## Dependencies
+
+* NGHam (This library was modified for this firmware)
+* DriverLib
+
 ## Operation Modes
 
 * DEBUG MODE
