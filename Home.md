@@ -1,5 +1,4 @@
-# FloripaSat - TTC
-## Telemetry, Tracking and Command (TT&amp;C) module of the FloripaSat project
+# FloripaSat TTC Wiki
 
 This module is divided in two submodules:
 
