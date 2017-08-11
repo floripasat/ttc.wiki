@@ -7,6 +7,8 @@ This module is divided in two submodules:
 
 The software of the telemetry submodule is under development in the OBDH module, and for now is not described in this page.
 
+![](https://github.com/floripasat/ttc/blob/master/img/ttc_board.png)
+
 ## Hardware
 
 * [MSP430F6659IPZR](http://www.ti.com/product/MSP430F6659), for the beacon.
