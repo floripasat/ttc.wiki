@@ -29,10 +29,10 @@ The following table describes the PC104 connector used pins. The first column is
 | 1 | GND | GND | GND | GND |
 | 2 | GND | GND | GND | GND |
 | 3 | - | - | UART RX @4800 bps from the EPS module. | - |
-| 4 | - | - | - | - |
-| 5 | - | - | - | - |
-| 6 | - | - | - | - |
-| 7 | - | - | - | - |
+| 4 | Telemetry radio module GPIO0 | Telemetry radio module GPIO1 | - | - |
+| 5 | Telemetry radio module GPIO2 | Enable beacon radio module power supply | - | - |
+| 6 | Telemetry radio module SDN | - | OBDH communication (SPI MOSI) | OBDH communication (SPI clock) |
+| 7 | - | - | OBDH communication (SPI chip select) | OBDH communication (SPI MISO) |
 | 8 | - | - | - | - |
 | 9 | - | - | - | - |
 | 10 | - | - | - | - |
