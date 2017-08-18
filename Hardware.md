@@ -1,17 +1,22 @@
 
 ## TTC Hardware
 
-The TTC board is composed by the following components:
+The TTC board is composed by the following main components:
 
 * MSP430F6659, as the beacon microcontroller.
 * RF4463F30, as the radio module for the beacon and the telemetry link.
 
+In the image below, a general hardware diagram can be seen:
+
+![](https://github.com/floripasat/ttc/blob/master/doc/hardware_diagram_small.png)
+
 ## MSP430F6659
 
+The beacon microcontroller is the [MSP430F6659IPZR](http://www.ti.com/product/MSP430F6659).
 
 ## RF4463F30
 
-The NiceRF RF4463F30 is transceiver module based on the Silicon Labs Si4463 radio. This module also contains a PA module to increase the output power up to 31 dBm.
+The NiceRF [RF4463F30](http://www.nicerf.com/product_153_140.html) is a transceiver module based on the Silicon Labs [Si4463](https://www.silabs.com/documents/public/data-sheets/Si4464-63-61-60.pdf) radio. This module also contains a PA module to increase the output power up to 31 dBm.
 
 ### Si4463 Features
 
@@ -26,5 +31,3 @@ The NiceRF RF4463F30 is transceiver module based on the Silicon Labs Si4463 radi
 | Data rate | 100 bps to 1 Mbps |
 | Power supply | 1,8 to 3,6 V |
 | TX and RX FIFOs | 64 bytes for each or 129 bytes shared | - |
-
-More details can be found [here](http://www.nicerf.com/product_153_140.html) and [here](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjojPDy0MvVAhXBSyYKHeEKDLUQFggnMAA&url=https%3A%2F%2Fwww.silabs.com%2Fdocuments%2Fpublic%2Fdata-sheets%2FSi4464-63-61-60.pdf&usg=AFQjCNFuHKAiS9N7Ag77thFQN5wq6RU64g).
