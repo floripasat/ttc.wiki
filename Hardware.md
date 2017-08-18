@@ -12,7 +12,31 @@ In the image below, a general hardware diagram can be seen:
 
 ## MSP430F6659
 
-The beacon microcontroller is the [MSP430F6659IPZR](http://www.ti.com/product/MSP430F6659).
+The beacon microcontroller is the [MSP430F6659IPZR](http://www.ti.com/product/MSP430F6659). Its main characteristics can be found in the table below:
+
+| Characteristic | Value |
+|:------------------|:-----|
+| CPU | MSP430 |
+| Frequency | Up to 20 MHz |
+| Non-volatile memory | 512 kB |
+| RAM | 66 kB |
+| GPIO Pins | 74 |
+| I2C | 3 |
+| SPI | 6 |
+| UART | 3 |
+| DMA | 6 |
+| ADC | ADC12-12ch |
+| Comparators | 12 inputs |
+| Timers - 16-bit | 4  |
+| Multiplier | 32x32 |
+| BSL | USB |
+| Min Vcc | 1,8 |
+| Max Vcc | 3,6 |
+| Active Power | 370 uA/MHz |
+| Standby Power (LPM3) | 2,6 uA |
+| Wakeup Time | 3 us |
+| Additional Features | USB<br>LCD<br>Real-Time Clock<br>Watchdog<br>DAC<br>Temp Sensor<br>Brown Out Reset<br>IrDA |
+| Operating Temperature Range | -40 to 85°C |
 
 ## RF4463F30
 
