@@ -1,6 +1,3 @@
-
-## TTC Hardware
-
 The TTC board is composed by the following main components:
 
 * MSP430F6659, as the beacon microcontroller.
