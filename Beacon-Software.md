@@ -1,7 +1,21 @@
 ## Dependencies
 
-* NGHam (This library was modified for this firmware)
-* DriverLib
+* [NGHam](https://github.com/skagmo/ngham) (This library was modified for this firmware)
+* [DriverLib](http://www.ti.com/tool/mspdriverlib)
+
+## Flowcharts
+
+### Main Flowchart
+
+<p align="center"> 
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_main_flowchart.png">
+</p>
+
+### Initialization Flowchart
+
+<p align="center"> 
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_init_flowchart.png">
+</p>
 
 ## Operation Modes
 
