@@ -1,4 +1,7 @@
 * [Home](https://github.com/floripasat/ttc/wiki)
+
+# Documentation
+
 * [Hardware](https://github.com/floripasat/ttc/wiki/Hardware)
     * [MSP430F6659](https://github.com/floripasat/ttc/wiki/Hardware#msp430f6659)
     * [RF4463F30](https://github.com/floripasat/ttc/wiki/Hardware#rf4463f30)
@@ -10,5 +13,8 @@
     * [Operation Modes](https://github.com/floripasat/ttc/wiki/Beacon-Software#operation-modes)
     * [Packets Payload](https://github.com/floripasat/ttc/wiki/Beacon-Software#packets-payload)
     * [USCI Configuration](https://github.com/floripasat/ttc/wiki/Beacon-Software#usci-configuration)
+
+# Tutorials
+
 * [Compiling](https://github.com/floripasat/ttc/wiki/Compiling-the-Project)
 * [Radios Configuration](https://github.com/floripasat/ttc/wiki/Radios-Configuration)
