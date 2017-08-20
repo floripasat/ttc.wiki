@@ -3,6 +3,12 @@
 * [NGHam](https://github.com/skagmo/ngham) (This library was modified for this firmware)
 * [DriverLib](http://www.ti.com/tool/mspdriverlib)
 
+## Software Layers
+
+<p align="center"> 
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/software_structure.png">
+</p>
+
 ## Flowcharts
 
 ### Main Flowchart
@@ -15,6 +21,18 @@
 
 <p align="center"> 
 <img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_init_flowchart.png">
+</p>
+
+### OBDH Communication ISR
+
+<p align="center"> 
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/obdh_isr.png">
+</p>
+
+### EPS Communication ISR
+
+<p align="center"> 
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/eps_isr.png">
 </p>
 
 ## Operation Modes
