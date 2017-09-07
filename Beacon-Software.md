@@ -87,3 +87,11 @@ If a fault occurs in the OBDH and the EPS modules, only the satellite ID is tran
 | USCI_A2 | SPI Slave | OBDH Bus |
 | USCI_B0 | SPI Master | Beacon Transceiver|
 | USCI_B2 | I2C Master | Antenna Bus |
+
+## Timers
+
+| Timer Interface | Mode | Period | Function |
+|:------|:--------------|:-----|:--------------------------------------------|
+| TIMER_A1 | Continuous-Compare | 1 s | Time control |
+| TIMER_A2 | Continuous-Overflow | 64 s | EPS communication timeout |
+| TIMER_B0 | Continuous-Overflow | 64 s | OBDH communication timeout |
