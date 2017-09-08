@@ -13,6 +13,7 @@
     * [Operation Modes](https://github.com/floripasat/ttc/wiki/Beacon-Software#operation-modes)
     * [Packets Payload](https://github.com/floripasat/ttc/wiki/Beacon-Software#packets-payload)
     * [USCI Configuration](https://github.com/floripasat/ttc/wiki/Beacon-Software#usci-configuration)
+    * [Timers](https://github.com/floripasat/ttc/wiki/Beacon-Software#timers)
 
 ## Tutorials
 
