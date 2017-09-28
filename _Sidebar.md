@@ -18,5 +18,5 @@
 ## Tutorials
 
 * [Radios Configuration](https://github.com/floripasat/ttc/wiki/Radios-Configuration)
-* [Compiling](https://github.com/floripasat/ttc/wiki/Compiling-the-Project)
+* [Compiling and building](https://github.com/floripasat/ttc/wiki/Compiling-the-Project)
 * [Power-on the module](https://github.com/floripasat/ttc/wiki/Power-on-the-TTC-module)
