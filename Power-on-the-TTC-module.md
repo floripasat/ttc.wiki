@@ -8,9 +8,11 @@ To power-on the TTC module, there are three different possibilities:
 
 To test just the beacon, there is no need to power-on the telemetry radio module. Turning on the telemetry radio only makes sense if an external module is connected and controlling it (Like an OBC or an OBDH).
 
+The connections reference of the TTC board can be found in [External Connections](https://github.com/floripasat/ttc/wiki/External-Connections).
+
 > TIP: A power source with current control (or limitation) is recommend during the development stage.
 
-The connections reference of the TTC board can be found in [External Connections](https://github.com/floripasat/ttc/wiki/External-Connections).
+> CAUTION: To prevent RF signal reflection, and a possible damage to the radio modules. ALWAYS connect an antenna before power-on the radio modules of the TTC board.
 
 ## Using an external power source for the beacon MCU
 
