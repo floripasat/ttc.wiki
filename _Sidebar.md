@@ -20,3 +20,7 @@
 * [Radios Configuration](https://github.com/floripasat/ttc/wiki/Radios-Configuration)
 * [Compiling and building](https://github.com/floripasat/ttc/wiki/Compiling-the-Project)
 * [Power-on the module](https://github.com/floripasat/ttc/wiki/Power-on-the-TTC-module)
+
+## Tests
+
+* [Output RF signal power](https://github.com/floripasat/ttc/wiki/Output-RF-signal-power)
