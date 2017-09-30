@@ -16,7 +16,7 @@ A brief description of each connection is presented in the following table:
 | 6 | Male pin header (1x2) | Power supply jumper. With a jumper, the beacon microcontroller power source comes from the JTAG connector. Without a jumper, the uC power supply comes from a pin of the PC104 connector. |
 | 7 | Female Angled MCX | 437 MHz band RF signal (Goes to the antenna module). |
 | 8 | Female Angled MCX | 145 MHz band RF signal (Goes to the antenna module). |
-| 9 | Male/Female PC104 | PC104. Power supply and communication buses with others stacked up modules. This connection is better described [here](https://github.com/floripasat/ttc/wiki/_new#pc104-pins). |
+| 9 | Male/Female PC104 | PC104. Power supply and communication buses with others stacked up modules. This connection is better described [here](https://github.com/floripasat/ttc/wiki/External-Connections#pc104-pins). |
 
 > OBS.: The connections 1, 2, 4 and 6 were designed to be used during the software development stage, and not during the satellite operation.
 
