@@ -57,7 +57,6 @@ In the normal satellite operation, the beacon packets contains the following dat
 | Accelerometer and gyroscope | 12 |
 | Time since boot | 4 |
 | Number of OBDH module resets since launch | 2 |
-| Redundancy checksum | 1 |
 
 If a fault on the OBDH module occurs, only the EPS data are transmitted:
 
@@ -69,7 +68,6 @@ If a fault on the OBDH module occurs, only the EPS data are transmitted:
 | Total charge of batteries | 2 |
 | Solar panels currents | 12 |
 | Solar panels voltages | 6 |
-| Redundancy checksum | 1 |
 
 If a fault occurs in the OBDH and the EPS modules, only the satellite ID is transmitted:
 
