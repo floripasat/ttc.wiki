@@ -68,6 +68,7 @@ If a fault on the OBDH module occurs, only the EPS data are transmitted:
 | Total charge of batteries | 2 |
 | Solar panels currents | 12 |
 | Solar panels voltages | 6 |
+| Energy level | 1 |
 
 If a fault occurs in the OBDH and the EPS modules, only the satellite ID is transmitted:
 
