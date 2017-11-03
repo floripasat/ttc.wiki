@@ -91,6 +91,4 @@ If a fault occurs in the OBDH and the EPS modules, only the satellite ID is tran
 
 | Timer Interface | Mode | Period | Function |
 |:------|:--------------|:-----|:--------------------------------------------|
-| TIMER_A0 | Continuous-Overflow | 64 s | EPS communication timeout |
 | TIMER_A1 | Continuous-Compare | 1 s | Time control |
-| TIMER_B0 | Continuous-Overflow | 64 s | OBDH communication timeout |
