@@ -20,6 +20,7 @@
 * [Radios Configuration](https://github.com/floripasat/ttc/wiki/Radios-Configuration)
 * [Compiling and building](https://github.com/floripasat/ttc/wiki/Compiling-and-building-the-firmware)
 * [Power-on the module](https://github.com/floripasat/ttc/wiki/Power-on-the-TTC-module)
+* [Receiving the Beacon Data](https://github.com/floripasat/ttc/wiki/Receiving-the-Beacon-Data)
 
 ## Tests
 
