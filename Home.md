@@ -1,6 +1,6 @@
 # FloripaSat TTC Wiki
 
-In this wiki page you can find the general documentation of the Telemetry, Tracking and Command of the FloripaSat project.
+In this wiki page you can find the general documentation of the Telemetry, Tracking and Command module of the FloripaSat project.
 
 This module is divided in two submodules:
 
