@@ -1,5 +1,7 @@
 # FloripaSat TTC Wiki
 
+In this wiki page you can find the general documentation of the Telemetry, Tracking and Command of the FloripaSat project.
+
 This module is divided in two submodules:
 
 * Beacon
@@ -54,4 +56,4 @@ The packets are transmitted in two protocols:
 
 All source code of the project can be found in [GitHub](https://github.com/floripasat).
 
-The official website of the project is [www.floripasat.ufsc.br](http://www.floripasat.ufsc.br/).
+The official website of the project is [floripasat.space](http://floripasat.space/).
