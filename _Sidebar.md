@@ -6,7 +6,7 @@
     * [MSP430F6659](https://github.com/floripasat/ttc/wiki/Hardware#msp430f6659)
     * [RF4463F30](https://github.com/floripasat/ttc/wiki/Hardware#rf4463f30)
 * [External Connections](https://github.com/floripasat/ttc/wiki/External-Connections)
-    * [PC104](https://github.com/floripasat/ttc/wiki/External-Connections#pc104-pins)
+    * [PCI-104](https://github.com/floripasat/ttc/wiki/External-Connections#pc104-pins)
 * [Beacon Software](https://github.com/floripasat/ttc/wiki/Beacon-Software)
     * [Flowcharts](https://github.com/floripasat/ttc/wiki/Beacon-Software#flowcharts)
     * [Dependencies](https://github.com/floripasat/ttc/wiki/Beacon-Software#dependencies)
