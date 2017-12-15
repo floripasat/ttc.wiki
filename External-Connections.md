@@ -13,16 +13,16 @@ A brief description of each connection is presented in the following table:
 | 3 | Male PicoBlade&trade; (x6) | JTAG and Debug. This connection contains the relevant pins of the connectors 2 and 4.  |
 | 4 | Male pin header (2x7)  | MSP430 JTAG. This connection is for programming the uC code, using a [MSP-FET](http://www.ti.com/tool/msp-fet) debugger. |
 | 5 | Male PicoBlade&trade; (x6)  | Antenna I2C. I2C bus for a communication channel with the antenna module. |
-| 6 | Male pin header (1x2) | Power supply jumper. With a jumper, the beacon microcontroller power source comes from the JTAG connector. Without a jumper, the uC power supply comes from a pin of the PC104 connector. |
+| 6 | Male pin header (1x2) | Power supply jumper. With a jumper, the beacon microcontroller power source comes from the JTAG connector. Without a jumper, the uC power supply comes from a pin of the PCI-104 connector. |
 | 7 | Female Angled MCX | 437 MHz band RF signal (Goes to the antenna module). |
 | 8 | Female Angled MCX | 145 MHz band RF signal (Goes to the antenna module). |
-| 9 | Male/Female PC104 | PC104. Power supply and communication buses with others stacked up modules. This connection is better described [here](https://github.com/floripasat/ttc/wiki/External-Connections#pc104-pins). |
+| 9 | Male/Female PCI-104 | PCI-104. Power supply and communication buses with others stacked up modules. This connection is better described [here](https://github.com/floripasat/ttc/wiki/External-Connections#pci-104-pins). |
 
 > OBS.: The connections 1, 2, 4 and 6 were designed to be used during the software development stage, and not during the satellite operation.
 
-## PC104 Pins
+## PCI-104 Pins
 
-The following table describes the PC104 connector used pins. The first column is the row number of the connector, and the remaining columns are the respective columns (Named as **H1A**, **H1B**, **H2A** and **H2B** respectively).
+The following table describes the PCI-104 connector used pins. The first column is the row number of the connector, and the remaining columns are the respective columns (Named as **H1A**, **H1B**, **H2A** and **H2B** respectively).
 
 | Row | H1A | H1B | H2A | H2B |
 |:----:|:-------:|:-------:|:-------:|:-------:|
