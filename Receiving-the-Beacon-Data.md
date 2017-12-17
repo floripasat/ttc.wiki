@@ -25,7 +25,7 @@ The instructions to receive the beacon signal in the GQRX are available bellow:
 
 The figure bellow, illustrates the reception of the beacon signal in the GQRX software.
 
-![](https://github.com/floripasat/ttc/blob/master/doc/receiving_signal_tutorial/beacon-signal-gqrx.png)
+![](https://github.com/floripasat/ttc/blob/master/doc/latex/figures/beacon-signal-gqrx.png)
 
 ## Receiving the beacon data
 
@@ -42,10 +42,10 @@ Using this method, you will be able to see the beacon (and the telemetry) data i
 
 Spectrum of the beacon signal:
 
-![](https://github.com/floripasat/ttc/blob/master/doc/receiving_signal_tutorial/beacon-signal.png)
+![](https://github.com/floripasat/ttc/blob/master/doc/latex/figures/beacon-signal-gnuradio.png)
 
 Decoded beacon data:
 
-![](https://github.com/floripasat/ttc/blob/master/doc/receiving_signal_tutorial/beacon-data-grs.png)
+![](https://github.com/floripasat/ttc/blob/master/doc/latex/figures/beacon-data-grs.png)
 
 > NOTE: You can find more infortation about the FloripaSat GRS software in its [github repository](https://github.com/floripasat/grs).
