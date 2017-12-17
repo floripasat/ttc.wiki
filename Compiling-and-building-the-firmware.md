@@ -8,7 +8,7 @@ After the download and installation of the CCS, open it and create a new project
 2. The following window will appear on the screen:
 
 <p align="center">
-<img src="https://github.com/floripasat/ttc/blob/master/doc/compiling_tutorial/ccs_project.png">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/ccs_project.png">
 </p>
 
 3. On "Target", select MSP430F6659
