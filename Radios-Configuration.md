@@ -13,7 +13,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Click in "Simulate radio" and go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/1.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-1.png">
 </p>
 
 ### Step 2
@@ -23,7 +23,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Click on "Select Radio" to go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/2.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-2.png">
 </p>
 
 ### Step 3
@@ -32,7 +32,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Click on "Select Application" to go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/3.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-3.png">
 </p>
 
 ### Step 4
@@ -45,7 +45,7 @@ After the installation of the software, the procedures to configure the beacon r
 > NOTE: For the telemetry link module, the base frequency is 437,9 Mhz.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/4.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-4.png">
 </p>
 
 ### Step 5
@@ -58,7 +58,7 @@ After the installation of the software, the procedures to configure the beacon r
 > NOTE: For the telemetry link module, the data rate is 2,4 kbps and the deviation is 2,5 kHz.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/5.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-5.png">
 </p>
 
 ### Step 6
@@ -68,7 +68,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/6.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-6.png">
 </p>
 
 ### Step 7
@@ -78,7 +78,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/7.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-7.png">
 </p>
 
 ### Step 8
@@ -87,7 +87,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/8.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-8.png">
 </p>
 
 ### Step 9
@@ -96,7 +96,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/9.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-9.png">
 </p>
 
 ### Step 10
@@ -105,7 +105,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/10.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-10.png">
 </p>
 
 ### Step 11
@@ -114,7 +114,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/11.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-11.png">
 </p>
 
 ### Step 12
@@ -123,7 +123,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/12.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-12.png">
 </p>
 
 ### Step 13
@@ -132,7 +132,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/13.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-13.png">
 </p>
 
 ### Step 14
@@ -149,7 +149,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Go to the next step.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/wds_tutorial/14.PNG">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-14.png">
 </p>
 
 ### Step 15
