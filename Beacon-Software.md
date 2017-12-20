@@ -20,7 +20,7 @@
 ### Initialization Flowchart
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_init_flowchart.png">
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_init_flowchart.png" width="550">
 </p>
 
 ### OBDH Communication ISR
