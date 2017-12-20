@@ -6,7 +6,7 @@
 ## Software Layers
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/software_structure.png">
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/software_structure.png" width="500">
 </p>
 
 ## Flowcharts
@@ -14,7 +14,7 @@
 ### Main Flowchart
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_main_flowchart.png">
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_main_flowchart.png" width="225">
 </p>
 
 ### Initialization Flowchart
@@ -26,13 +26,13 @@
 ### OBDH Communication ISR
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/obdh_isr.png">
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/obdh_isr.png" width="400">
 </p>
 
 ### EPS Communication ISR
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/eps_isr.png">
+<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/eps_isr.png" width="400">
 </p>
 
 ## Operation Modes
