@@ -5,7 +5,7 @@ The TTC board is composed by the following main components:
 
 In the image below, a general hardware diagram can be seen:
 
-![](https://github.com/floripasat/ttc/blob/master/doc/hardware_diagram_small.png)
+![](https://github.com/floripasat/ttc/blob/master/doc/hardware_diagram.png)
 
 ## MSP430F6659
 
