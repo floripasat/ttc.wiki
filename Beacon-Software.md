@@ -1,13 +1,24 @@
 ## Dependencies
 
-* [NGHam](https://github.com/skagmo/ngham) (This library was modified for this firmware)
-* [DriverLib](http://www.ti.com/tool/mspdriverlib)
+The beacon software is dependent of the following libraries:
+
+* [NGHam](https://github.com/skagmo/ngham): Used to generate and interpret the NGHam protocol packets (This library was modified for this firmware).
+* [DriverLib](http://www.ti.com/tool/mspdriverlib): Used to handle the internal peripherals of the MSP430F6659 uC.
 
 ## Software Layers
+
+The image below describes the software layers of the beacon system.
 
 <p align="center"> 
 <img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/software_structure.png" width="500">
 </p>
+
+It is composed by five layers:
+
+* Hardware layer: All the TTC hardware (MSP430F6659 and the RF4463F30).
+* Drivers layer: The software to make the interface with the hardware (Internal peripherals of the uC, the radio module and the antenna module).
+* System layer: General usage functions and resources of the beacon system (like data structures, power management, etc.).
+* Application layer: The main beacon software, where all the tasks were implemented.
 
 ## Flowcharts
 
