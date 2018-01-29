@@ -51,9 +51,3 @@ The packets are transmitted in two protocols:
 
 * Preamble: 4 bytes (0xAA)
 * Sync. Word: 4 bytes (0x5D, 0xE6, 0x2A, 0x7E)
-
-## References
-
-All source code of the project can be found in [GitHub](https://github.com/floripasat).
-
-The official website of the project is [floripasat.space](http://floripasat.space/).
