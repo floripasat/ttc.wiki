@@ -52,3 +52,16 @@ The NiceRF [RF4463F30](http://www.nicerf.com/product_153_140.html) is a transcei
 | Data rate | 100 bps to 1 Mbps |
 | Power supply | 1,8 to 3,6 V |
 | TX and RX FIFOs | 64 bytes for each or 129 bytes shared | - |
+
+## PCB
+
+The PCB (Printed Circuit Board) of the TTC module has basically the MSP430F6659 ic, the RF4463F30 module and all the external connectors.
+
+Some characteristics of this PCB:
+
+* The components and traces of the board are distributed over two layers.
+* The RF modules are placed in a isolated ground plane (Connected to the main GND using a ferrite bead).
+* The antenna output of the RF4463F30 modules are connected to their respective connector over a 50 Ohm coupled trace.
+
+All the external connections of this board are described [here](https://github.com/floripasat/ttc/wiki/External-Connections).
+
