@@ -6,6 +6,7 @@
 * [Hardware](https://github.com/floripasat/ttc/wiki/Hardware)
     * [MSP430F6659](https://github.com/floripasat/ttc/wiki/Hardware#msp430f6659)
     * [RF4463F30](https://github.com/floripasat/ttc/wiki/Hardware#rf4463f30)
+    * [Schematics](https://github.com/floripasat/ttc/wiki/Hardware#schematics)
     * [PCB](https://github.com/floripasat/ttc/wiki/Hardware#pcb)
 * [External Connections](https://github.com/floripasat/ttc/wiki/External-Connections)
     * [PCI-104](https://github.com/floripasat/ttc/wiki/External-Connections#pci-104-pins)
