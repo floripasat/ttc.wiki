@@ -69,3 +69,10 @@ Some characteristics of this PCB:
 
 All the external connections of this board are described [here](https://github.com/floripasat/ttc/wiki/External-Connections).
 
+### Types of assembly
+
+The TTC PCB has two types of assembly: Develop and flight.
+
+The develop type has the purpose to be used during the development stage and tests. In this version, the connectors 3 and 5 are not soldered (Using [this](https://github.com/floripasat/ttc/wiki/External-Connections) page as reference).
+
+The flight version were designed to be used during the satellite operation. In this version, the connectors 1, 2, 4 and 6, and the reset button, are not soldered.
