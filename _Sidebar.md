@@ -20,6 +20,7 @@
 
 ## Tutorials
 
+* [PCB assembling](https://github.com/floripasat/ttc/wiki/PCB-assembling)
 * [Radios Configuration](https://github.com/floripasat/ttc/wiki/Radios-Configuration)
 * [Compiling and building](https://github.com/floripasat/ttc/wiki/Compiling-and-building-the-firmware)
 * [Power-on the module](https://github.com/floripasat/ttc/wiki/Power-on-the-TTC-module)
