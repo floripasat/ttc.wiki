@@ -1,8 +1,9 @@
 * [Home](https://github.com/floripasat/ttc/wiki)
+* [FAQ](https://github.com/floripasat/ttc/wiki/FAQ)
 
 ## Documentation
 
-* [Requirements](https://github.com/floripasat/ttc/wiki/Requirements)
+* [Module requirements](https://github.com/floripasat/ttc/wiki/Requirements)
 * [Hardware](https://github.com/floripasat/ttc/wiki/Hardware)
     * [MSP430F6659](https://github.com/floripasat/ttc/wiki/Hardware#msp430f6659)
     * [RF4463F30](https://github.com/floripasat/ttc/wiki/Hardware#rf4463f30)
