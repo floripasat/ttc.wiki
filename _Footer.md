@@ -1,7 +1,1 @@
-## References
-
-All source code of the project can be found in [GitHub](https://github.com/floripasat).
-
-Module documentation [here](https://github.com/floripasat/ttc/blob/master/doc/latex/build/ttc.pdf) (PDF version).
-
-The official website of the project is [floripasat.space](http://floripasat.space/).
+[Home](https://github.com/floripasat/documentation/wiki) | [Overview](https://github.com/floripasat/documentation/wiki/Satellite-General-Description) | [Website](http://www.floripasat.space) | [Software Docs](http://www.floripasat.space/docs) | [Team](http://www.floripasat.space/team) | [Contact](https://github.com/floripasat/documentation/wiki/Contact) | [Facebook](https://www.facebook.com/floripasatproject) | © 2017-2018 FloripaSat
