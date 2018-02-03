@@ -11,6 +11,7 @@
     * [PCB](https://github.com/floripasat/ttc/wiki/Hardware#pcb)
 * [External Connections](https://github.com/floripasat/ttc/wiki/External-Connections)
     * [PCI-104](https://github.com/floripasat/ttc/wiki/External-Connections#pci-104-pins)
+* [Communication buses](https://github.com/floripasat/ttc/wiki/Communication-buses)
 * [Beacon Software](https://github.com/floripasat/ttc/wiki/Beacon-Software)
     * [Flowcharts](https://github.com/floripasat/ttc/wiki/Beacon-Software#flowcharts)
     * [Dependencies](https://github.com/floripasat/ttc/wiki/Beacon-Software#dependencies)
