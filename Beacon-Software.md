@@ -1,3 +1,9 @@
+General information:
+
+* All the firmware is written in C
+* All the software was developed in the [Code Composer Studio IDE](http://www.ti.com/tool/ccstudio) (Version 7.2.0).
+* The Si4463 basic configuration was made in the [WDS](https://www.silabs.com/products/development-tools/software/wireless-development-suite) (Version 3.2.11)
+
 ## Dependencies
 
 The beacon software is dependent of the following libraries:
