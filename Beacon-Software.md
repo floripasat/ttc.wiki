@@ -54,9 +54,13 @@ It is composed by five layers:
 
 ## Operation Modes
 
-* DEBUG MODE
-* TEST MODE
-* FLIGHT MODE
+There are three operation modes in the beacon software:
+
+* DEBUG MODE: In this mode, the operation of the beacon is described through an UART port. At every operation, a message describing what is happening is transmitted to the debug UART port.
+* TEST MODE: In this mode, the antenna deployment routines are not executed. This is the main mode to use during the satellite integration tests.
+* FLIGHT MODE: This is the mode to use in flight, with all the available resources enabled.
+
+The selection of the operation mode can be done using the "[BEACON_MODE](https://github.com/floripasat/ttc/blob/master/beacon/config/config.h#L63)" variable in the "[config.h](https://github.com/floripasat/ttc/blob/master/beacon/config/config.h)" file.
 
 ## Packets Payload
 
