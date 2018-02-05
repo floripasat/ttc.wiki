@@ -28,17 +28,61 @@ It is composed by five layers:
 
 ## Flowcharts
 
-### Main Flowchart
+### Main
 
 <p align="center"> 
 <img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_main_flowchart.png" width="225">
 </p>
 
-### Initialization Flowchart
+### Initialization
 
 <p align="center"> 
 <img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_init_flowchart.png" width="550">
 </p>
+
+#### Watchdog
+
+The watchdog is initialized using the ACLK as clock source and a 512k clock divider (generating a 16 second watchdog). The counter starts right after the initialization.
+
+#### CPU
+
+
+
+#### Memory
+
+
+
+#### Time
+
+
+
+#### Timer
+
+
+
+#### Antenna
+
+
+
+#### EPS Communication Bus
+
+
+
+#### OBDH Communication Bus
+
+
+
+#### Radio
+
+
+
+#### RF Protocols
+
+
+
+#### Operational Parameters
+
+
 
 ### OBDH Communication ISR
 
