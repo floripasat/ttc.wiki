@@ -18,9 +18,7 @@ The engineering model of the TTC module can be seen in the figure below.
 
 In the menu on the right of this page, you can find further information about this module.
 
-## General Characteristics
-
-General data of the TTC module:
+## General Information
 
 ### Beacon
 
