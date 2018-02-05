@@ -30,6 +30,7 @@ In the menu on the right of this page, you can find further information about th
 * Protocols: [NGHam](https://github.com/skagmo/ngham) and [AX.25](http://www.ax25.net/)
 * Packets preamble: 4 bytes (0xAA)
 * Packets sync. word: 4 bytes (0x5D, 0xE6, 0x2A, 0x7E)
+* Transmission period: 10, 20 or 30 seconds between packets (It is dependent of the [energy level](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode) of the satellite)
 
 ### Transceiver
 
