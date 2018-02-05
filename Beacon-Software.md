@@ -97,6 +97,8 @@ If a fault occurs in the OBDH and the EPS modules, only the satellite ID is tran
 |:------------------------------------------|:--|
 | Satellite ID: "FLORIPASAT" | 10 |
 
+The decodification of the packets data are done automatically by the GRS software, but if you want to do it manually, you can use [these](http://127.0.0.1) equations.
+
 ## USCI Configuration
 
 | MSP Interface | Mode | Connected Components |
