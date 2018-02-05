@@ -3,7 +3,7 @@
 
 ## Documentation
 
-* [Module requirements](https://github.com/floripasat/ttc/wiki/Requirements)
+* [Module Requirements](https://github.com/floripasat/ttc/wiki/Requirements)
 * [Hardware](https://github.com/floripasat/ttc/wiki/Hardware)
     * [MSP430F6659](https://github.com/floripasat/ttc/wiki/Hardware#msp430f6659)
     * [RF4463F30](https://github.com/floripasat/ttc/wiki/Hardware#rf4463f30)
@@ -11,10 +11,10 @@
     * [PCB](https://github.com/floripasat/ttc/wiki/Hardware#pcb)
 * [External Connections](https://github.com/floripasat/ttc/wiki/External-Connections)
     * [PCI-104](https://github.com/floripasat/ttc/wiki/External-Connections#pci-104-pins)
-* [Communication buses](https://github.com/floripasat/ttc/wiki/Communication-buses)
+* [Communication Buses](https://github.com/floripasat/ttc/wiki/Communication-buses)
 * [Beacon Software](https://github.com/floripasat/ttc/wiki/Beacon-Software)
     * [Dependencies](https://github.com/floripasat/ttc/wiki/Beacon-Software#dependencies)
-    * [Software layers](https://github.com/floripasat/ttc/wiki/Beacon-Software#software-layers)
+    * [Software Layers](https://github.com/floripasat/ttc/wiki/Beacon-Software#software-layers)
     * [Flowcharts](https://github.com/floripasat/ttc/wiki/Beacon-Software#flowcharts)
     * [Operation Modes](https://github.com/floripasat/ttc/wiki/Beacon-Software#operation-modes)
     * [Packets Payload](https://github.com/floripasat/ttc/wiki/Beacon-Software#packets-payload)
@@ -24,15 +24,15 @@
 
 ## Tutorials
 
-* [PCB assembling](https://github.com/floripasat/ttc/wiki/PCB-assembling)
+* [PCB Assembling](https://github.com/floripasat/ttc/wiki/PCB-assembling)
 * [Radios Configuration](https://github.com/floripasat/ttc/wiki/Radios-Configuration)
-* [Compiling and building](https://github.com/floripasat/ttc/wiki/Compiling-and-building-the-firmware)
-* [Power-on the module](https://github.com/floripasat/ttc/wiki/Power-on-the-TTC-module)
+* [Compiling and Building](https://github.com/floripasat/ttc/wiki/Compiling-and-building-the-firmware)
+* [Power-on the Module](https://github.com/floripasat/ttc/wiki/Power-on-the-TTC-module)
 * [Receiving the Beacon Data](https://github.com/floripasat/ttc/wiki/Receiving-the-Beacon-Data)
 
 ## Tests
 
-* [Output RF signal power](https://github.com/floripasat/ttc/wiki/Output-RF-signal-power)
+* [Output RF Signal Power](https://github.com/floripasat/ttc/wiki/Output-RF-signal-power)
 
 ## Contributing
 
