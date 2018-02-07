@@ -46,23 +46,25 @@ The watchdog is initialized using the ACLK as clock source and a 512k clock divi
 
 #### CPU
 
+For the CPU configuration, the core voltage is setted to level 2 (required for a clock between 12 and 20 MHz). The DCO FLL reference is setted to REF0 (with the clock divider equal to 1). The ACLK clock is setted to be equal to REF0 (same as DCO, clock divider equal to 1). The SMCLK reference is setted to be the DCO, but with a divider factor equal to 4.
 
+So, the final configuration is: MCLK = 16 MHz, SMCLK = 4 MHz and ACLK = 32,768 kHz.
 
 #### Memory
 
-
+> NOTE: Under development.
 
 #### Time
 
-
+During the time initialization, the last value stored in the memory is loaded and the counter continues from it value, preventing the lost of time reference after a system reboot or fault.
 
 #### Timer
 
-
+For the system time, a 1 second timer is used (using the timer interruption to increment a second counter variable, 32-bit unsigned integer). This counting starts from the last value stored into the memory.
 
 #### Antenna
 
-
+> NOTE: Under development.
 
 #### EPS Communication Bus
 
