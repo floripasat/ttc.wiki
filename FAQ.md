@@ -1,5 +1,4 @@
 1. What is TT&C? What is it for?  
-
 Telemetry, Tracking and Command is the communication module of FloripaSat,whose function is to make the communication between Ground Station and satellite. To transmist is necessary two sub-modules: the first one is beacon that transmit in VHF, and another one is to transmit in UHF the temeletry and reciever commands. The radios are command by Radio Frequency.
 
 2. Qual a função do beacon? What data is present?
