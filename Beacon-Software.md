@@ -1,6 +1,6 @@
 The beacon software is responsible to transmit periodic beacon signals, containing the satellite identification and a basic telemetry data.
 
-To achieve it, this software communicates with other modules of the satellite (to acquire date to transmit in the beacon packets), controls the beacon's radio module and its antenna module.
+To achieve it, this software communicates with other modules of the satellite (to acquire data to transmit in the beacon packets), controls the beacon's radio module and its antenna module.
 
 It's written in C, using the [Code Composer Studio IDE](http://www.ti.com/tool/CCSTUDIO) (Version 7.4.0). The radio module (Si4463 IC) is configured using the [WDS](https://www.silabs.com/products/development-tools/software/wireless-development-suite) (Version 3.2.11), a step-by-step tutorial is available [here](https://github.com/floripasat/ttc/wiki/Radios-Configuration).
 
