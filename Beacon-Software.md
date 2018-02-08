@@ -88,11 +88,15 @@ For the system time, a 1 second timer is used (using the timer interruption to i
 
 ### OBDH Communication ISR
 
+The flowchart of the interruption service routine (ISR) of the OBDH communication can be seen below. Basically, when a new byte arrives, it is pushed to a queue (if it isn't full), and periodically, the OBDH communication task process these new bytes (taking out the bytes from the queue).
+
 <p align="center"> 
 <img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/obdh_isr.png" width="400">
 </p>
 
 ### EPS Communication ISR
+
+The flowchart of the interruption service routine (ISR) of the EPS communication can be seen below. It's operation is equal to the OBDH communication ISR.
 
 <p align="center"> 
 <img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/eps_isr.png" width="400">
