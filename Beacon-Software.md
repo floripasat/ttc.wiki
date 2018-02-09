@@ -147,6 +147,8 @@ The decodification of the packets data are done automatically by the GRS softwar
 
 ## USCI Configuration
 
+The table below, briefly list all the used USCI interfaces from the uC.
+
 | MSP Interface | Mode | Connected Components |
 |:------|:----------|:--------------------------------------------|
 | USCI_A0 | UART RX | EPS Bus |
@@ -157,6 +159,8 @@ The decodification of the packets data are done automatically by the GRS softwar
 | USCI_B2 | I2C Master | Antenna Bus |
 
 ## Timers
+
+Only one timer from the uC is used: It is used as the internal time reference.
 
 | Timer Interface | Mode | Period | Function |
 |:------|:--------------|:-----|:--------------------------------------------|
