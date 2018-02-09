@@ -68,23 +68,19 @@ For the system time, a 1 second timer is used (using the timer interruption to i
 
 #### EPS Communication Bus
 
-
+The EPS communication bus (UART) is configured at a transfer rate of 4800 bps, no parity bit, LSB first and one stop bit. The clock source of this UART bus is the SMCLK. The EPS queue is also initialized.
 
 #### OBDH Communication Bus
 
-
+The same occurs for the OBDH communication bus (SPI): the transfer rate is 2400 bps and the endianness is MSB first. The OBDH queue is also initialized.
 
 #### Radio
 
-
+During the initialization of the radio, it is reseted and all the configuration parameters are transfered to the radio module. More informations about this process can be found in the radio IC documentation.
 
 #### RF Protocols
 
-
-
-#### Operational Parameters
-
-
+The NGHam, AX.25 and the FSP protocols also need an initialization, to set internal variables and counters.
 
 ### OBDH Communication ISR
 
