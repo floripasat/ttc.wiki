@@ -84,3 +84,15 @@ The TTC PCB has two types of assembly: Develop and flight.
 The develop type has the purpose to be used during the development stage and tests. In this version, the connectors 3 and 5 are not soldered (Using [this](https://github.com/floripasat/ttc/wiki/External-Connections) page as reference).
 
 The flight version were designed to be used during the satellite operation. In this version, the connectors 1, 2, 4 and 6, and the reset button, are not soldered.
+
+## Power Budget
+
+The detailed power consumption of the TTC module is available in the tables below.
+
+Static power budget:
+
+![](https://github.com/floripasat/ttc/blob/master/doc/latex/figures/power_budget_static.png)
+
+Dynamic power budget:
+
+![](https://github.com/floripasat/ttc/blob/master/doc/latex/figures/power_budget_dynamic.png)
