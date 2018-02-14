@@ -23,3 +23,11 @@ Yes.
 
 7. What is the maximum range needed to receive the TTC signals?  
 The maximum range is about __km.
+
+8. Which parts are divided the module TT&C?  
+The TT&C board can be divided in six sub-parts:  
+* The microcontroller, which will be called “uC” from now on;
+* The radio transceiver, which will be called “radio” from now on;
+* The radio transmitter one, which will be called “Beacon 1” from now on;
+* The radio transmitter two, which will be called “Beacon 2” from now on;
+* The radio transmitter three, which will be called “Beacon 3” from now on;
