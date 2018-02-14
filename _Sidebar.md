@@ -9,6 +9,7 @@
     * [RF4463F30](https://github.com/floripasat/ttc/wiki/Hardware#rf4463f30)
     * [Schematics](https://github.com/floripasat/ttc/wiki/Hardware#schematics)
     * [PCB](https://github.com/floripasat/ttc/wiki/Hardware#pcb)
+    * [Power consumption](https://github.com/floripasat/ttc/wiki/Hardware#power-consumption)
 * [External Connections](https://github.com/floripasat/ttc/wiki/External-Connections)
     * [PCI-104](https://github.com/floripasat/ttc/wiki/External-Connections#pci-104-pins)
 * [Communication Buses](https://github.com/floripasat/ttc/wiki/Communication-buses)
