@@ -1,7 +1,7 @@
 1. What is TT&C? What is it for?  
 Telemetry, Tracking and Command is the communication module of FloripaSat, whose function is to make the communication between Ground Station and satellite. It's very important too, because TT&C is responsible to receive commands and process commands from ground station.
 
-2. What is the function of the beacon signal? What data is present?
+2. What is the function of the beacon signal? What data is present?  
 The beacon is a sub-module and is responsible to transmit periodically (every 10 seconds in [energy level](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode) 1 or 2) some basic telemetry and the identification data (ID). The beacon every time will transmit, except case the satellite be in hibernation or shutdown mode. The data are listed on this [link](https://github.com/floripasat/ttc/wiki/Beacon-Software#packets-payload) and was added because has fundamental informations.
 
 3. Which frequencies are used by the TTC?   
