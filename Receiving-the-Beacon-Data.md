@@ -1,8 +1,8 @@
 ## Required Softwares
 
-* [GQRX](http://gqrx.dk/) (For just receive the signal)
+* [GQRX](http://gqrx.dk/) (Just for receiving the signal)
 * RTL-SDR drivers (The GRQX will install all the required drivers)
-* [FloripaSat GRS](https://github.com/floripasat/grs) (For receive the signal and data)
+* [FloripaSat GRS](https://github.com/floripasat/grs) (For receiving the signal and data)
 
 > NOTE: For Windows platform, you can use the [SDR#](https://airspy.com/download/) software (It's usage is similar to the GRQX). In this case, you will only be able to receive the signal, for now, the FloripaSat GRS software is not available for Windows.
 
