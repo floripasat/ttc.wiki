@@ -55,7 +55,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Change the deviation to 2,5 kHz
 - Go to the next step.
 
-> NOTE: For the telemetry link module, the data rate is 2,4 kbps and the deviation is 2,5 kHz.
+> NOTE: For the telemetry link module, the data rate is 2,4 kbps and the deviation is 5 kHz.
 
 <p align="center"> 
 <img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-5.png">
