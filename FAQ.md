@@ -1,8 +1,8 @@
 **1. What is TT&C? What is it for?**  
-Telemetry, Tracking and Command is the communication module of FloripaSat, whose function is to make the communication between Ground Station and satellite. It's very important too, because TT&C is responsible to receive commands and process commands from ground station.
+Telemetry, Tracking and Command is the communication module of FloripaSat, whose function is to make the communication between Ground Station and satellite. It's very important too, because TT&C is responsible for receiving and processing commands from ground station.
 
 **2. What is the function of the beacon signal? What data is present?**  
-The beacon is a sub-module and is responsible to transmit periodically (every 10 seconds in [energy level](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode) 1 or 2) some basic telemetry and the identification data (ID). The beacon every time will transmit, except case the satellite be in hibernation or shutdown mode. The data are listed on this [link](https://github.com/floripasat/ttc/wiki/Beacon-Software#packets-payload) and was added because has fundamental informations.
+The beacon is a sub-module and is responsible for periodically transmitting (every 10 seconds in [energy level](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode) 1 or 2) some basic telemetry and the identification data (ID). The beacon will transmit all the time, except if the satellite is in hibernation or shutdown mode. The data is listed on this [link](https://github.com/floripasat/ttc/wiki/Beacon-Software#packets-payload) and was added because it has fundamental informations.
 
 **3. Which frequencies are used by the TTC?**   
 The frequencies used are: 
@@ -13,7 +13,7 @@ The frequencies used are:
 The CubeSat will have the RF power output to the transmitting antenna input no greater than 1,5 W. But, will have the RF power output to the transmitting antenna input no less than 1,0 W (or 30 dBm).
 
 **4. What is the transmission rate?**  
-The TTC transmit data at a baud rate of 1200 bps.
+The TTC transmits data at a baud rate of 1200 bps.
 
 **5. What modulation/protocol is used?**  
 This module shall modulate and demodulate information using GFSK. The TT&C beacon shall transmit packet in both NGHam and AX.25 protocols. It's important to have two protocols to compare the performance.
