@@ -1,5 +1,5 @@
 **1. What is TT&C? What is it for?**  
-Telemetry, Tracking and Command is the communication module of FloripaSat, whose function is to make the communication between Ground Station and satellite. It's very important too, because TT&C is responsible for receiving and processing commands from ground station.
+Telemetry, Tracking and Command is the communication module of FloripaSat, whose function is to make the communication between Ground Station and the satellite. It's very important too, because TT&C is responsible for receiving and processing commands from ground station.
 
 **2. What is the function of the beacon signal? What data is present?**  
 The beacon is a sub-module and is responsible for periodically transmitting (every 10 seconds in [energy level](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode) 1 or 2) some basic telemetry and the identification data (ID). The beacon will transmit all the time, except if the satellite is in hibernation or shutdown mode. The data is listed on this [link](https://github.com/floripasat/ttc/wiki/Beacon-Software#packets-payload) and was added because it has fundamental informations.
@@ -10,7 +10,7 @@ The frequencies used are:
 * 437,9 Mhz to telemetry.
 
 **4. What is the minimum power needed to transmit from TTC?**  
-The CubeSat will have the RF power output to the transmitting antenna input no greater than 1,5 W. But, will have the RF power output to the transmitting antenna input no less than 1,0 W (or 30 dBm).
+The CubeSat will have the RF power output to the transmitting antenna input no greater than 1,5 W. But, it will have the RF power output to the transmitting antenna input no less than 1,0 W (or 30 dBm).
 
 **4. What is the transmission rate?**  
 The TTC transmits data at a baud rate of 1200 bps.
@@ -24,7 +24,7 @@ Yes.
 **7. What is the maximum range needed to receive the TTC signals?**  
 The maximum range is about __km.
 
-**8. Into Which parts the TT&C module is divided?**  
+**8. Into which parts the TT&C module is divided?**  
 The TT&C board can be divided in six sub-parts:  
 * The microcontroller, which will be called “uC”;
 * The radio transceiver, which will be called “radio”;
