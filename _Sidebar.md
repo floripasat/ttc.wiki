@@ -35,7 +35,7 @@
 
 * [Output RF Frequency](https://github.com/floripasat/ttc/wiki/Output-RF-Frequency)
 * [Output RF Signal Power](https://github.com/floripasat/ttc/wiki/Output-RF-signal-power)
-* [Output Signal Harmonics](https://github.com/floripasat/ttc/wiki/Output-Signal-Harmonics)
+* [Output RF Signal Harmonics](https://github.com/floripasat/ttc/wiki/Output-RF-Signal-Harmonics)
 
 ## Contributing
 
