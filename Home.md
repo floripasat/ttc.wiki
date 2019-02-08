@@ -13,7 +13,7 @@ The telemetry sub-module is controlled by the OBDH module (The OBC of the satell
 The engineering model of the TTC module can be seen in the figure below.
 
 <p align="center">
-<img src="https://github.com/floripasat/ttc/blob/master/img/ttc_board.png">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/img/ttc_board.png">
 </p>
 
 In the menu on the right of this page, you can find further information about this module.
