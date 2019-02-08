@@ -2,7 +2,7 @@ This page describes the external available connections of the TTC module.
 
 In the image below, all the external connections are enumerated.
 
-![](https://github.com/floripasat/ttc/blob/master/img/ttc_board_pins.png)
+![](https://github.com/floripasat/ttc/blob/master/doc/img/ttc_board_pins.png)
 
 A brief description of each connection is presented in the following table:
 
