@@ -16,7 +16,7 @@ The beacon software is dependent of the following libraries:
 The image below describes the software layers of the beacon system.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/software_structure.png" width="500">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/img/software_structure.png" width="500">
 </p>
 
 It is composed by five layers:
@@ -31,13 +31,13 @@ It is composed by five layers:
 ### Main
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_main_flowchart.png" width="225">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/img/beacon_main_flowchart.png" width="225">
 </p>
 
 ### Initialization
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/beacon_init_flowchart.png" width="550">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/img/beacon_init_flowchart.png" width="550">
 </p>
 
 #### Watchdog
@@ -87,7 +87,7 @@ The NGHam, AX.25 and the FSP protocols also need an initialization, to set inter
 The flowchart of the interruption service routine (ISR) of the OBDH communication can be seen below. Basically, when a new byte arrives, it is pushed to a queue (if it isn't full), and periodically, the OBDH communication task process these new bytes (taking out the bytes from the queue).
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/obdh_isr.png" width="400">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/img/obdh_isr.png" width="400">
 </p>
 
 ### EPS Communication ISR
@@ -95,7 +95,7 @@ The flowchart of the interruption service routine (ISR) of the OBDH communicatio
 The flowchart of the interruption service routine (ISR) of the EPS communication can be seen below. It's operation is equal to the OBDH communication ISR.
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/beacon/doc/eps_isr.png" width="400">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/img/eps_isr.png" width="400">
 </p>
 
 ## Operation Modes
