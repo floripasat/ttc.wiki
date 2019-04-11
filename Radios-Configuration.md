@@ -42,7 +42,7 @@ After the installation of the software, the procedures to configure the beacon r
 - Change the crystal tolerance to 10,0 ppm (Both RX and TX).
 - Go to the next step.
 
-> NOTE: For the telemetry link module, the base frequency is 437,9 Mhz.
+> NOTE: For the telemetry link module, the base frequency is 436,1 Mhz.
 
 <p align="center"> 
 <img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/wds-tutorial-4.png">
