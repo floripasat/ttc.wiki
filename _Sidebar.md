@@ -30,6 +30,7 @@
 * [Compiling and Building](https://github.com/floripasat/ttc/wiki/Compiling-and-building-the-firmware)
 * [Power-on the Module](https://github.com/floripasat/ttc/wiki/Power-on-the-TTC-module)
 * [Receiving the Beacon Data](https://github.com/floripasat/ttc/wiki/Receiving-the-Beacon-Data)
+* [Frequency Calibration](https://github.com/floripasat/ttc/wiki/Frequency-Calibration)
 
 ## Tests
 
