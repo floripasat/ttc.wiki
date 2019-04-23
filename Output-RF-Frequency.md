@@ -9,9 +9,9 @@
 
 ## Downlink
 
-* Target: 437,9 MHz
-* Measurement: ~= 437,9 MHz
+* Target: 436,1 MHz
+* Measurement: ~= 436,10025 MHz
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/tests/downlink_frequency.jpg">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/tests/downlink_frequency_436.jpg">
 </p>
