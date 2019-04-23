@@ -1,15 +1,19 @@
 ## Beacon
 
 * Target: 30 dBm
-* Measurement: ~= 22 dBm (+3 dB including the cable and the connectors losses)
+* Measurement: ~= 27.61 dBm (+~3 dB including the cable and the connectors losses)
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/tests/beacon_output_power.jpg">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/tests/beacon_power_5v.jpg">
 </p>
 
 ## Downlink
 
 * Target: 30 dBm
-* Measurement: ~= 27 dBm (+3 dB including the cable and the connectors losses)
+* Measurement: ~= 26.61 dBm (+~3 dB including the cable and the connectors losses)
 
-See the result of the frequency measurement [here](https://github.com/floripasat/ttc/wiki/Output-RF-Frequency).
+<p align="center"> 
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/tests/downlink_power.jpg">
+</p>
+
+> NOTE: Input voltage of the downlink radio = 3.3 V
