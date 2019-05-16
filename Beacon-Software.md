@@ -114,7 +114,8 @@ In the normal satellite operation, the beacon packets contains the following dat
 
 | Information | Length (Bytes) |
 |:------------------------------------------|:--|
-| Satellite ID: "FLORIPASAT" | 10 |
+| Packet ID code | 1 |
+| Satellite callsign | 7 |
 | Batteries voltages | 4 |
 | Batteries tempearatures | 6 |
 | Total charge of batteries | 2 |
@@ -129,7 +130,8 @@ If a fault on the OBDH module occurs, only the EPS data are transmitted:
 
 | Information | Length (Bytes) |
 |:------------------------------------------|:--|
-| Satellite ID: "FLORIPASAT" | 10 |
+| Packet ID code | 1 |
+| Satellite callsign | 7 |
 | Batteries voltages | 4 |
 | Batteries tempearatures | 6 |
 | Total charge of batteries | 2 |
@@ -141,6 +143,8 @@ If a fault occurs in the OBDH and the EPS modules, only the satellite ID is tran
 
 | Information | Length (Bytes) |
 |:------------------------------------------|:--|
+| Packet ID code | 1 |
+| Satellite callsign | 7 |
 | Satellite ID: "FLORIPASAT" | 10 |
 
 The decodification of the packets data are done automatically by the GRS software, but if you want to do it manually, you can use [these](http://127.0.0.1) equations.
