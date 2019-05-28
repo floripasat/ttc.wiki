@@ -22,6 +22,7 @@
     * [USCI Configuration](https://github.com/floripasat/ttc/wiki/Beacon-Software#usci-configuration)
     * [Timers](https://github.com/floripasat/ttc/wiki/Beacon-Software#timers)
 * [Beacon Tasks](https://github.com/floripasat/ttc/wiki/Beacon-Tasks)
+* [Downlink](https://github.com/floripasat/ttc/wiki/Downlink)
 
 ## Tutorials
 
