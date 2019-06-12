@@ -8,7 +8,7 @@ The beacon is a independent sub-module who transmits a periodic signal containin
 
 The Downlink/Uplink sub-module is the main communication device. It has a bidirectional data link to receive telecommands from the earth and transmit all the requested data.
 
-The Downlink/Uplink sub-module is controlled by the OBDH module (The OBC of the satellite), and the software for handling with this sub-module is under development in the [OBDH repository](https://github.com/floripasat/obdh), and is not documented here.
+The Downlink/Uplink sub-module is controlled by the OBDH module (The OBC of the satellite), and the software for handling with this sub-module is under development in the [OBDH repository](https://github.com/floripasat/obdh).
 
 The engineering model of the TTC module can be seen in the figure below.
 
