@@ -1,10 +1,10 @@
 ## Beacon
 
 * Target: 30 dBm
-* Measurement: ~= 27.61 dBm (+~3 dB including the cable and the connectors losses)
+* Measurement: ~= 28.73 dBm (+ ~3 dB including the connection losses)
 
 <p align="center"> 
-<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/tests/beacon_power_5v.jpg">
+<img src="https://github.com/floripasat/ttc/blob/master/doc/latex/figures/tests/beacon_output_power.png">
 </p>
 
 ## Downlink
