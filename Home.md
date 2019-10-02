@@ -2,9 +2,9 @@
 
 In this wiki page you can find the general documentation of the Telemetry, Tracking and Command module of the [FloripaSat project](https://github.com/floripasat/documentation/wiki).
 
-The TTC (or TT&C) is the communication module of the FloripaSat cubesat. It is responsible to make the communication between the earth (A ground station) and the satellite, and is divided in two sub-modules: Beacon and Downlink/Uplink.
+The TTC (or TT&C) is the communication module of the FloripaSat CubeSat. It is responsible to make the communication between the earth (A ground station) and the satellite, and is divided in two sub-modules: Beacon and Downlink/Uplink.
 
-The beacon is a independent sub-module who transmits a periodic signal containing an identification data (ID) of the satellite and some basic telemetry data.
+The beacon is an independent sub-module who transmits a periodic signal containing an identification data (ID) of the satellite and some basic telemetry data.
 
 The Downlink/Uplink sub-module is the main communication device. It has a bidirectional data link to receive telecommands from the earth and transmit all the requested data.
 
