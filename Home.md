@@ -23,7 +23,7 @@ In the menu on the right of this page, you can find further information about th
 ### Beacon
 
 * Frequency: 145,9 MHz
-* Modulation: GFSK
+* Modulation: GFSK (BT=0.5)
 * Baudrate: 1,2 ksps
 * Deviation: 2,5 kHz
 * Power: 30 dBm (1000 mW)
@@ -35,7 +35,7 @@ In the menu on the right of this page, you can find further information about th
 ### Downlink and Uplink
 
 * Frequency: 436,1 MHz
-* Modulation: GFSK
+* Modulation: GFSK (BT=0.5)
 * Baudrate: 2,4 ksps
 * Deviation: 5 kHz
 * Power: 30 dBm (1000 mW)
